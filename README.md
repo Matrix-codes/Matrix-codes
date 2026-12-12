@@ -1,9 +1,5 @@
 <p align="center">
-  <img src="./assets/greeting.svg" alt="Hi there, I am Rohit Bhatt" width="100%" />
-</p>
-
-<p align="center">
-  <img src="./assets/banner.svg" alt="Rohit Bhatt — Full-Stack Developer • Web Creator • AI Enthusiast" width="100%" />
+  <img src="./assets/banner.svg" alt="Hi there, I am Rohit Bhatt — Full-Stack Developer • Web Creator • AI Enthusiast" width="100%" />
 </p>
 
 <p align="center">
