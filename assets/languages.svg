@@ -1,0 +1,42 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 128" width="100%">
+  <defs>
+    <linearGradient id="langBg" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#0d0b16"/>
+      <stop offset="100%" stop-color="#08070f"/>
+    </linearGradient>
+    <clipPath id="barClip">
+      <rect x="0" y="0" width="904" height="12" rx="6"/>
+    </clipPath>
+  </defs>
+
+  <rect x="0.75" y="0.75" width="958.5" height="126.5" rx="14" fill="url(#langBg)" stroke="#271d42" stroke-width="1.5"/>
+
+  <!-- Bar chart icon + title -->
+  <g transform="translate(28, 22)">
+    <rect x="0" y="7" width="4" height="11" rx="1.5" fill="#7e22ce"/>
+    <rect x="6" y="2" width="4" height="16" rx="1.5" fill="#a855f7"/>
+    <rect x="12" y="5" width="4" height="13" rx="1.5" fill="#c084fc"/>
+  </g>
+  <text x="56" y="38" font-family="'Segoe UI', -apple-system, BlinkMacSystemFont, sans-serif" font-size="17.5" font-weight="700" fill="#f3f4f6">Languages</text>
+  <text x="932" y="36" text-anchor="end" font-family="'Segoe UI', -apple-system, BlinkMacSystemFont, sans-serif" font-size="12" fill="#6b7280">Public Repositories</text>
+
+  <!-- Progress Bar -->
+  <g transform="translate(28, 56)" clip-path="url(#barClip)">
+      <rect x="0" y="0" width="391.4" height="12" fill="#f1e05a"/>
+      <rect x="391.4" y="0" width="214.2" height="12" fill="#3178c6"/>
+      <rect x="605.6" y="0" width="122" height="12" fill="#a855f7"/>
+      <rect x="727.6" y="0" width="116.6" height="12" fill="#e34c26"/>
+      <rect x="844.2" y="0" width="53.3" height="12" fill="#3b82f6"/>
+      <rect x="897.5" y="0" width="6.5" height="12" fill="#22c55e"/>
+  </g>
+
+  <!-- Legend -->
+  <g transform="translate(28, 96)" font-family="'Segoe UI', -apple-system, BlinkMacSystemFont, sans-serif" font-size="13">
+    <circle cx="6" cy="-4" r="5" fill="#f1e05a"/><text x="17" y="0" fill="#e5e7eb" font-weight="600">JavaScript</text><text x="86" y="0" fill="#9ca3af">43.3%</text>
+    <circle cx="154" cy="-4" r="5" fill="#3178c6"/><text x="165" y="0" fill="#e5e7eb" font-weight="600">TypeScript</text><text x="234" y="0" fill="#9ca3af">23.7%</text>
+    <circle cx="302" cy="-4" r="5" fill="#a855f7"/><text x="313" y="0" fill="#e5e7eb" font-weight="600">CSS</text><text x="342" y="0" fill="#9ca3af">13.5%</text>
+    <circle cx="408" cy="-4" r="5" fill="#e34c26"/><text x="419" y="0" fill="#e5e7eb" font-weight="600">HTML</text><text x="460" y="0" fill="#9ca3af">12.9%</text>
+    <circle cx="526" cy="-4" r="5" fill="#3b82f6"/><text x="537" y="0" fill="#e5e7eb" font-weight="600">Python</text><text x="586" y="0" fill="#9ca3af">5.9%</text>
+    <circle cx="644" cy="-4" r="5" fill="#22c55e"/><text x="655" y="0" fill="#e5e7eb" font-weight="600">C#</text><text x="676" y="0" fill="#9ca3af">0.7%</text>
+  </g>
+</svg>
