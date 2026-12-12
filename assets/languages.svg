@@ -4,6 +4,11 @@
       <stop offset="0%" stop-color="#0d0b16"/>
       <stop offset="100%" stop-color="#08070f"/>
     </linearGradient>
+    <linearGradient id="shimmer" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#ffffff" stop-opacity="0"/>
+      <stop offset="50%" stop-color="#ffffff" stop-opacity="0.32"/>
+      <stop offset="100%" stop-color="#ffffff" stop-opacity="0"/>
+    </linearGradient>
     <clipPath id="barClip">
       <rect x="0" y="0" width="904" height="12" rx="6"/>
     </clipPath>
@@ -20,7 +25,7 @@
   <text x="56" y="38" font-family="'Segoe UI', -apple-system, BlinkMacSystemFont, sans-serif" font-size="17.5" font-weight="700" fill="#f3f4f6">Languages</text>
   <text x="932" y="36" text-anchor="end" font-family="'Segoe UI', -apple-system, BlinkMacSystemFont, sans-serif" font-size="12" fill="#6b7280">Public Repositories</text>
 
-  <!-- Progress Bar -->
+  <!-- Progress Bar with animated shimmer sweep -->
   <g transform="translate(28, 56)" clip-path="url(#barClip)">
       <rect x="0" y="0" width="391.4" height="12" fill="#f1e05a"/>
       <rect x="391.4" y="0" width="214.2" height="12" fill="#3178c6"/>
@@ -28,6 +33,9 @@
       <rect x="727.6" y="0" width="116.6" height="12" fill="#e34c26"/>
       <rect x="844.2" y="0" width="53.3" height="12" fill="#3b82f6"/>
       <rect x="897.5" y="0" width="6.5" height="12" fill="#22c55e"/>
+    <rect x="-180" y="0" width="180" height="12" fill="url(#shimmer)">
+      <animate attributeName="x" values="-180;960" dur="3.8s" repeatCount="indefinite"/>
+    </rect>
   </g>
 
   <!-- Legend -->
