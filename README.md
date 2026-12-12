@@ -15,5 +15,11 @@
 </p>
 
 <p align="center">
-  <img src="./assets/languages.svg" alt="Languages across public repositories" width="100%" />
+  <a href="https://github.com/Matrix-codes/FSDClass">
+    <img src="./assets/pin-1.svg" alt="FSDClass — Full-Stack Web Project" width="29.5%" />
+  </a>
+  <a href="https://github.com/Matrix-codes/FF_PC_GAME_CHEAT_SRC">
+    <img src="./assets/pin-2.svg" alt="MATRIX-Panel — Gaming Panel" width="29.5%" />
+  </a>
+  <img src="./assets/languages.svg" alt="Languages across public repositories" width="36.9%" />
 </p>
